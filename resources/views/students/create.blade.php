@@ -6,6 +6,7 @@
     <title>Add Student</title>
 </head>
 <body>
+    <x-navbar />
 
     <h1>Add New Student</h1>
 

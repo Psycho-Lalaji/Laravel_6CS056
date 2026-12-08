@@ -6,6 +6,7 @@
     <title>Edit Student</title>
 </head>
 <body>
+    <x-navbar />
 
     <h1>Edit Student</h1>
 
